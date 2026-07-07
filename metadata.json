@@ -1,0 +1,6 @@
+{
+  "name": "Mountain View Resort",
+  "description": "Experience luxury and nature at Mountain View Resort, a peaceful 5-star retreat overlooking the mountains of Bani Gala, Islamabad, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

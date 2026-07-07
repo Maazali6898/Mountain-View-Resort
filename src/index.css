@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Sophisticated Dark Brand Theme */
+  --color-brand-dark: #0a0c0b;
+  --color-brand-card: #121212;
+  --color-brand-gold: #D4C3A3;
+  --color-brand-green: #1B2A22;
+  --color-brand-text: #f5f5f0;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+.dark ::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #292524;
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #1c1917;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1c1917;
+}
+
+/* Fluid styling for custom masonry images */
+.columns-1 {
+  column-count: 1;
+}
+@media (min-width: 640px) {
+  .columns-2 {
+    column-count: 2;
+  }
+}
+@media (min-width: 1024px) {
+  .columns-3 {
+    column-count: 3;
+  }
+}
+
+/* Custom dark overrides where browser is strict */
+.dark body {
+  background-color: #0a0c0b;
+}
